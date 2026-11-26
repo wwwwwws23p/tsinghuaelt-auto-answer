@@ -15,8 +15,9 @@
 
 ### 2. 导入脚本
 
-**最快：** 装了 Tampermonkey 之后，直接点这个文件在 GitHub 上的 **Raw** 地址，油猴会自动弹出安装页 → 点「安装」。
-（把 `USERSCRIPT_RAW_URL` 换成本仓库 raw 链接，例如 `https://raw.githubusercontent.com/<用户名>/<仓库名>/main/tsinghuaelt-auto.user.js`）
+**最快：** 装了 Tampermonkey 之后，直接点下面的链接，油猴会自动弹出安装页 → 点「安装」。
+
+👉 **[点我安装脚本](https://raw.githubusercontent.com/wwwwwws23p/tsinghuaelt-auto-answer/main/tsinghuaelt-auto.user.js)**
 
 **手动导入：**
 1. 点浏览器工具栏的油猴图标 → **管理面板**
